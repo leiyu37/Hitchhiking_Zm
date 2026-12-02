@@ -1,2 +1,2 @@
 # Hitchhiking_Zm
-Annual life-history strategy hitchhikes low-light adaptation in a clonal seagrass
+Fitness trade-offs between alternative states of an ancient chromosomal inversion drive sympatric ecotype differentiation in the seagrass Zostera marina
